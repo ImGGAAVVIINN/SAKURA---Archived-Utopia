@@ -1,3 +1,7 @@
+            New File              535119        XFTrumpet mute-02 01 G#2.flac
+          New Dir         27    H:\Recovery\WinFR\Recovery_20261223_011432\Users\Ascend\Documents\Xfer\Serum 2 Presets\Multisamples\Factory\Winds\Trumpet Vib Samples\
+            New File              425625        XFTrumpet Vib-01 02 A#2.flac
+            New File              406994        XFTrumpet Vib-01 02 A#3.flac
             New File              364883        XFTrumpet Vib-01 02 A#4.flac
             New File              247190        XFTrumpet Vib-01 02 C3.flac
             New File              440785        XFTrumpet Vib-01 02 C5.flac
@@ -6073,7 +6077,7 @@
    Files :     29223     29223         0         0         0       768
    Bytes :   7.140 g   7.140 g         0         0         0    8.38 m
    Times :   0:00:13   0:00:00                       0:00:00   0:00:13
-   Ended : Wednesday, 23 December 2026 10:37:43 AM
+   Ended : Wednesday, 23 December 2026 10:40:11 AM
 
 
 ========== Music ==========
@@ -6082,7 +6086,7 @@
    ROBOCOPY     ::     Robust File Copy for Windows
 -------------------------------------------------------------------------------
 
-  Started : Wednesday, 23 December 2026 10:37:43 AM
+  Started : Wednesday, 23 December 2026 10:40:11 AM
    Source : H:\Recovery\WinFR\Recovery_20261223_011432\Users\Ascend\Music\
      Dest : C:\Users\Ascend\Music\
 
@@ -6949,7 +6953,7 @@
    Files :       756       756         0         0         0        17
    Bytes :  12.135 g  12.135 g         0         0         0    3.02 m
    Times :   0:00:00   0:00:00                       0:00:00   0:00:00
-   Ended : Wednesday, 23 December 2026 10:37:43 AM
+   Ended : Wednesday, 23 December 2026 10:40:11 AM
 
 
 ========== Pictures ==========
@@ -6958,7 +6962,7 @@
    ROBOCOPY     ::     Robust File Copy for Windows
 -------------------------------------------------------------------------------
 
-  Started : Wednesday, 23 December 2026 10:37:44 AM
+  Started : Wednesday, 23 December 2026 10:40:11 AM
    Source : H:\Recovery\WinFR\Recovery_20261223_011432\Users\Ascend\Pictures\
      Dest : C:\Users\Ascend\Pictures\
 
@@ -8751,7 +8755,7 @@
    Files :      1762      1762         0         0         0         5
    Bytes :   1.561 g   1.561 g         0         0         0     1.1 k
    Times :   0:00:00   0:00:00                       0:00:00   0:00:00
-   Ended : Wednesday, 23 December 2026 10:37:44 AM
+   Ended : Wednesday, 23 December 2026 10:40:12 AM
 
 
 ========== Videos ==========
@@ -8760,7 +8764,7 @@
    ROBOCOPY     ::     Robust File Copy for Windows
 -------------------------------------------------------------------------------
 
-  Started : Wednesday, 23 December 2026 10:37:44 AM
+  Started : Wednesday, 23 December 2026 10:40:12 AM
    Source : H:\Recovery\WinFR\Recovery_20261223_011432\Users\Ascend\Videos\
      Dest : C:\Users\Ascend\Videos\
 
@@ -8881,7 +8885,7 @@
    Files :        93        93         0         0         0         2
    Bytes :   2.592 g   2.592 g         0         0         0       694
    Times :   0:00:00   0:00:00                       0:00:00   0:00:00
-   Ended : Wednesday, 23 December 2026 10:37:44 AM
+   Ended : Wednesday, 23 December 2026 10:40:12 AM
 
 PS C:\Users\Ascend>
 PS C:\Users\Ascend> Write-Host "`n========== RAINMETER SKINS ==========" -ForegroundColor Cyan
@@ -8897,8 +8901,3 @@ PS C:\Users\Ascend> if (Test-Path -LiteralPath $rainmeter) {
 >> } else {
 >>     Write-Host 'Recovered Rainmeter Skins directory not found.'
 >> }
-Recovered Rainmeter Skins directory not found.
-PS C:\Users\Ascend>
-PS C:\Users\Ascend>
-PS C:\Users\Ascend>
-PS C:\Users\Ascend>
